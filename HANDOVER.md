@@ -3,11 +3,11 @@
 This theme provides a clean, ultra-premium solution for the G82K automotive ecommerce website, replacing the previous "patch" plugins with a proper theme layer.
 
 ## Deliverable
-- **File**: `g82k-theme-v1.zip`
+- **File**: `g82k-theme.zip`
 - **Base Theme**: Storefront (Must be installed)
 
 ## Installation Instructions
-1. **Upload Theme**: In WordPress Admin, go to **Appearance > Themes > Add New > Upload Theme**. Select `g82k-theme-v1.zip` and install.
+1. **Upload Theme**: In WordPress Admin, go to **Appearance > Themes > Add New > Upload Theme**. Select `g82k-theme.zip` and install.
 2. **Activate**: Activate the **G82K Storefront Child** theme.
 3. **Deactivate Patch Plugins**: Once the theme is active, you can safely deactivate and delete the following plugins:
    - G82K Bootstrap Flat
