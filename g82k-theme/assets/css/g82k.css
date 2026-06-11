@@ -1,0 +1,419 @@
+:root {
+    --g82k-bg: #06090d;
+    --g82k-ink: #f6f8fb;
+    --g82k-muted: #9ca8b5;
+    --g82k-line: rgba(255,255,255,.11);
+    --g82k-card: rgba(14,21,30,.84);
+    --g82k-teal: #16e2c2;
+    --g82k-blue: #3da8ff;
+    --g82k-gold: #f5c15c;
+    --g82k-black: #070b0f;
+    --g82k-carbon: #0e151c;
+    --g82k-panel: #141e27;
+    --g82k-steel: #b7c2cc;
+    --g82k-alloy: #f4f7fa;
+    --g82k-red: #ff4b5c;
+}
+
+/* Base Styles */
+body {
+    background: var(--g82k-bg);
+    color: var(--g82k-ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+.site, .site-content, .content-area, #primary, main {
+    background: transparent !important;
+}
+
+a {
+    color: var(--g82k-blue);
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+}
+
+a:hover {
+    color: var(--g82k-teal);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--g82k-ink);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.5em;
+}
+
+/* Header & Navigation */
+.site-header {
+    background: rgba(6, 9, 13, 0.96) !important;
+    border-bottom: 1px solid var(--g82k-line) !important;
+    padding: 0 !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 999 !important;
+    backdrop-filter: blur(20px);
+}
+
+.admin-bar .site-header {
+    top: 32px !important;
+}
+
+.site-header .col-full {
+    max-width: 1280px !important;
+    margin: auto !important;
+    padding: 10px 24px !important;
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center !important;
+}
+
+.g82k-utility-bar {
+    background: #000;
+    border-bottom: 1px solid var(--g82k-line);
+    color: var(--g82k-muted);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.g82k-utility-bar .col-full {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.g82k-utility-bar a {
+    color: var(--g82k-teal);
+    margin-left: 15px;
+}
+
+.site-branding {
+    margin: 0 !important;
+    flex: 0 0 auto;
+}
+
+.site-branding .site-title {
+    margin: 0;
+}
+
+.site-branding .site-title a {
+    color: #fff !important;
+    font-size: 26px !important;
+    font-weight: 900 !important;
+    display: flex;
+    align-items: center;
+}
+
+.site-branding .site-title a:before {
+    content: "";
+    width: 8px;
+    height: 24px;
+    background: linear-gradient(to bottom, var(--g82k-teal), var(--g82k-blue));
+    margin-right: 12px;
+    border-radius: 2px;
+    box-shadow: 0 0 15px rgba(22, 226, 194, 0.4);
+}
+
+.site-header .main-navigation {
+    margin: 0 !important;
+}
+
+.main-navigation ul.menu > li > a {
+    color: #fff !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    padding: 10px 15px !important;
+}
+
+.main-navigation ul.menu > li > a:hover {
+    color: var(--g82k-teal) !important;
+}
+
+.g82k-header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Compact Search */
+.site-search {
+    width: 240px !important;
+}
+
+.site-search input[type=search] {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid var(--g82k-line) !important;
+    border-radius: 20px !important;
+    color: #fff !important;
+    height: 36px !important;
+    padding: 0 15px !important;
+    font-size: 13px !important;
+}
+
+/* Cart */
+.site-header-cart .cart-contents {
+    padding: 0 !important;
+    background: transparent !important;
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.site-header-cart .cart-contents:after {
+    color: var(--g82k-teal);
+}
+
+/* Buttons */
+.button, button, input[type=submit], .woocommerce a.button, .woocommerce button.button, .woocommerce input.button {
+    background: linear-gradient(135deg, var(--g82k-teal), var(--g82k-blue)) !important;
+    color: #000 !important;
+    font-weight: 800 !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 12px 28px !important;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    box-shadow: 0 4px 15px rgba(22, 226, 194, 0.2) !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button:hover, .woocommerce a.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(22, 226, 194, 0.3) !important;
+    filter: brightness(1.1);
+}
+
+.button.is-style-outline, .is-style-outline .wp-block-button__link {
+    background: transparent !important;
+    border: 2px solid var(--g82k-line) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+
+.button.is-style-outline:hover {
+    border-color: var(--g82k-teal) !important;
+    color: var(--g82k-teal) !important;
+}
+
+/* Shop / Product Grid */
+.woocommerce-listing {
+    padding: 60px 0;
+}
+
+ul.products li.product {
+    background: var(--g82k-card) !important;
+    border: 1px solid var(--g82k-line) !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin-bottom: 30px !important;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+ul.products li.product:hover {
+    border-color: var(--g82k-blue);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+ul.products li.product img {
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px !important;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+ul.products li.product .woocommerce-loop-product__title {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #fff !important;
+    margin-bottom: 10px !important;
+}
+
+ul.products li.product .price {
+    color: var(--g82k-teal) !important;
+    font-size: 18px !important;
+    font-weight: 800 !important;
+    display: block;
+    margin-bottom: 15px !important;
+}
+
+/* Single Product */
+.single-product div.product {
+    padding-top: 40px;
+}
+
+.single-product div.product .woocommerce-product-gallery img {
+    border-radius: 12px;
+    background: #fff;
+    padding: 20px;
+}
+
+.single-product div.product .summary {
+    padding: 0 20px;
+}
+
+.single-product div.product .product_title {
+    font-size: 36px !important;
+    line-height: 1.1;
+}
+
+.single-product div.product .price {
+    font-size: 28px !important;
+    color: var(--g82k-teal) !important;
+    margin: 20px 0 !important;
+}
+
+.woocommerce-product-details__short-description {
+    color: var(--g82k-muted);
+    font-size: 16px;
+}
+
+.single-product div.product form.cart .quantity input {
+    background: var(--g82k-carbon);
+    border: 1px solid var(--g82k-line);
+    color: #fff;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+.woocommerce-tabs ul.tabs {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid var(--g82k-line) !important;
+}
+
+.woocommerce-tabs ul.tabs li {
+    background: transparent !important;
+    border: none !important;
+}
+
+.woocommerce-tabs ul.tabs li a {
+    color: var(--g82k-muted) !important;
+    font-weight: 700;
+}
+
+.woocommerce-tabs ul.tabs li.active a {
+    color: var(--g82k-teal) !important;
+}
+
+.woocommerce-Tabs-panel {
+    background: var(--g82k-card);
+    border-radius: 0 0 12px 12px;
+    padding: 30px !important;
+}
+
+/* Cart & Checkout */
+.woocommerce-cart-form, .cart-collaterals, .woocommerce-checkout {
+    background: var(--g82k-card);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--g82k-line);
+}
+
+.shop_table {
+    border: none !important;
+    background: transparent !important;
+}
+
+.shop_table thead th {
+    border-bottom: 1px solid var(--g82k-line) !important;
+    color: var(--g82k-muted);
+}
+
+.shop_table td {
+    border-bottom: 1px solid var(--g82k-line) !important;
+    padding: 20px 0 !important;
+}
+
+.cart-subtotal, .order-total {
+    color: #fff;
+}
+
+#payment {
+    background: var(--g82k-carbon) !important;
+    border-radius: 8px !important;
+}
+
+/* Forms */
+input[type=text], input[type=email], input[type=tel], input[type=password], textarea, select {
+    background: var(--g82k-carbon) !important;
+    border: 1px solid var(--g82k-line) !important;
+    color: #fff !important;
+    border-radius: 6px !important;
+    padding: 12px 15px !important;
+}
+
+/* Account */
+.woocommerce-MyAccount-navigation ul {
+    list-style: none;
+    padding: 0;
+}
+
+.woocommerce-MyAccount-navigation ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--g82k-line);
+}
+
+.woocommerce-MyAccount-navigation ul li a {
+    color: var(--g82k-muted);
+    font-weight: 600;
+}
+
+.woocommerce-MyAccount-navigation ul li.is-active a {
+    color: var(--g82k-teal);
+}
+
+/* Homepage specific */
+.g82k-premium-hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://g82k.co.uk/wp-content/uploads/2026/06/hero-bg.jpg') center/cover no-repeat; /* Placeholder for future background image */
+    background: radial-gradient(circle at 70% 30%, rgba(61, 168, 255, 0.15), transparent), radial-gradient(circle at 30% 70%, rgba(22, 226, 194, 0.1), transparent), var(--g82k-bg);
+}
+
+/* Footer */
+.site-footer {
+    background: #040608 !important;
+    padding: 80px 0 40px !important;
+    border-top: 1px solid var(--g82k-line) !important;
+}
+
+.site-footer .widget-title {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .site-header .col-full {
+        flex-wrap: wrap;
+    }
+    .site-search {
+        order: 3;
+        width: 100% !important;
+        margin-top: 15px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .g82k-proof-row {
+        grid-template-columns: 1fr !important;
+    }
+    .g82k-category-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .site-branding .site-title a {
+        font-size: 20px !important;
+    }
+}
